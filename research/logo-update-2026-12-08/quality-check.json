@@ -1,0 +1,348 @@
+{
+  "files": [
+    {
+      "path": "public\\docs\\contract\\c001.hwpx",
+      "preserved_entries": 24
+    },
+    {
+      "path": "public\\docs\\contract\\c027.hwpx",
+      "preserved_entries": 11
+    },
+    {
+      "path": "public\\docs\\contract\\c055.hwpx",
+      "preserved_entries": 24
+    },
+    {
+      "path": "public\\docs\\contract\\c073.hwpx",
+      "preserved_entries": 21
+    },
+    {
+      "path": "public\\docs\\contract\\c114.hwpx",
+      "preserved_entries": 13
+    },
+    {
+      "path": "public\\docs\\contract\\c002.pdf",
+      "pages": 4,
+      "changed_pages": 1,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 2
+    },
+    {
+      "path": "public\\docs\\contract\\c004.pdf",
+      "pages": 4,
+      "changed_pages": 1,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 2
+    },
+    {
+      "path": "public\\docs\\contract\\c072.pdf",
+      "pages": 4,
+      "changed_pages": 1,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 2
+    },
+    {
+      "path": "public\\docs\\expense\\eopmu-ganso.pdf",
+      "pages": 3,
+      "changed_pages": 1,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 2
+    },
+    {
+      "path": "public\\docs\\expense\\gongmujik-imgeum-2026.pdf",
+      "pages": 14,
+      "changed_pages": 2,
+      "max_outside_delta": 19,
+      "outside_pixels_over_12": 61,
+      "rendered_pages": 3
+    },
+    {
+      "path": "public\\docs\\property\\p071.pdf",
+      "pages": 1,
+      "changed_pages": 1,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 1
+    },
+    {
+      "path": "public\\docs\\property\\p088.pdf",
+      "pages": 2,
+      "changed_pages": 1,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 2
+    },
+    {
+      "path": "public\\docs\\contract\\c029.pdf",
+      "pages": 22,
+      "changed_pages": 2,
+      "max_outside_delta": 12,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 3
+    },
+    {
+      "path": "public\\docs\\contract\\c054.pdf",
+      "pages": 14,
+      "changed_pages": 5,
+      "max_outside_delta": 13,
+      "outside_pixels_over_12": 62,
+      "rendered_pages": 6
+    },
+    {
+      "path": "public\\docs\\contract\\c075.pdf",
+      "pages": 15,
+      "changed_pages": 2,
+      "max_outside_delta": 21,
+      "outside_pixels_over_12": 12,
+      "rendered_pages": 3
+    },
+    {
+      "path": "public\\docs\\contract\\c086.hwpx",
+      "preserved_entries": 11
+    },
+    {
+      "path": "public\\docs\\property\\p050.hwpx",
+      "preserved_entries": 26
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w031.hwpx",
+      "preserved_entries": 11
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w050.hwpx",
+      "preserved_entries": 42
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w055.hwpx",
+      "preserved_entries": 10
+    },
+    {
+      "path": "public\\docs\\contract\\c087.hwpx",
+      "preserved_entries": 11
+    },
+    {
+      "path": "public\\docs\\contract\\c105.hwpx",
+      "preserved_entries": 18
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w073.odt",
+      "preserved_entries": 7
+    },
+    {
+      "path": "public\\docs\\expense\\jichul-improve-2024.hwpx",
+      "preserved_entries": 16
+    },
+    {
+      "path": "public\\docs\\expense\\k-edufine-2024.pdf",
+      "pages": 55,
+      "changed_pages": 1,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 2
+    },
+    {
+      "path": "public\\docs\\salary-official\\o006.pdf",
+      "pages": 107,
+      "changed_pages": 2,
+      "max_outside_delta": 16,
+      "outside_pixels_over_12": 10,
+      "rendered_pages": 3
+    },
+    {
+      "path": "public\\docs\\salary-official\\o022.pdf",
+      "pages": 11,
+      "changed_pages": 11,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 11
+    },
+    {
+      "path": "public\\docs\\salary-official\\o031.pdf",
+      "pages": 11,
+      "changed_pages": 1,
+      "max_outside_delta": 17,
+      "outside_pixels_over_12": 8,
+      "rendered_pages": 2
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w014.pdf",
+      "pages": 140,
+      "changed_pages": 1,
+      "max_outside_delta": 14,
+      "outside_pixels_over_12": 3,
+      "rendered_pages": 2
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w028.hwpx",
+      "preserved_entries": 11
+    },
+    {
+      "path": "public\\docs\\gongtong\\press-form-2026.hwp",
+      "preserved_streams": 9
+    },
+    {
+      "path": "public\\docs\\property\\p035.hwp",
+      "preserved_streams": 9
+    },
+    {
+      "path": "public\\docs\\property\\p052.hwp",
+      "preserved_streams": 9
+    },
+    {
+      "path": "public\\docs\\property\\p056.hwp",
+      "preserved_streams": 9
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w016.hwp",
+      "preserved_streams": 8
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w017.hwp",
+      "preserved_streams": 8
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w030.hwp",
+      "preserved_streams": 8
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w032.hwp",
+      "preserved_streams": 9
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w048.hwp",
+      "preserved_streams": 16
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w049.hwp",
+      "preserved_streams": 16
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w054.hwp",
+      "preserved_streams": 10
+    },
+    {
+      "path": "public\\docs\\welfare\\w005.hwp",
+      "preserved_streams": 8
+    },
+    {
+      "path": "public\\docs\\welfare\\w006.hwp",
+      "preserved_streams": 10
+    },
+    {
+      "path": "public\\docs\\contract\\c015.hwpx",
+      "preserved_entries": 57
+    },
+    {
+      "path": "public\\docs\\contract\\c032.pdf",
+      "pages": 96,
+      "changed_pages": 1,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 2
+    },
+    {
+      "path": "public\\docs\\expense\\yesan-jichim-2026.pdf",
+      "pages": 230,
+      "changed_pages": 2,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 3
+    },
+    {
+      "path": "public\\docs\\expense\\yesan-teukbyeol-2026.pdf",
+      "pages": 395,
+      "changed_pages": 3,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 4
+    },
+    {
+      "path": "public\\docs\\gongtong\\press-guide.pdf",
+      "pages": 11,
+      "changed_pages": 2,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 3
+    },
+    {
+      "path": "public\\docs\\gongtong\\sinmungo-manual.hwpx",
+      "preserved_entries": 42
+    },
+    {
+      "path": "public\\docs\\property\\p058.pdf",
+      "pages": 107,
+      "changed_pages": 2,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 3
+    },
+    {
+      "path": "public\\docs\\salary-official\\o040.pdf",
+      "pages": 107,
+      "changed_pages": 2,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 3
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w007.pdf",
+      "pages": 126,
+      "changed_pages": 2,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 3
+    },
+    {
+      "path": "public\\docs\\gongtong\\admin-manual-2026.pdf",
+      "pages": 422,
+      "changed_pages": 1,
+      "max_outside_delta": 0,
+      "outside_pixels_over_12": 0,
+      "rendered_pages": 2
+    },
+    {
+      "path": "public\\docs\\contract\\c030.hwpx",
+      "preserved_entries": 22
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w046.hwpx",
+      "preserved_entries": 16
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w034.hwp",
+      "preserved_streams": 14
+    },
+    {
+      "path": "public\\docs\\salary-worker\\w047.hwp",
+      "preserved_streams": 14
+    }
+  ],
+  "reviewed_variances": [
+    {
+      "path": "public\\docs\\expense\\gongmujik-imgeum-2026.pdf",
+      "page": 3,
+      "pixels_over_12": 61,
+      "max_delta": 19,
+      "review": "Visually compared: faint pixels at old logo boundaries or isolated antialiasing pixels; no body/layout changes."
+    },
+    {
+      "path": "public\\docs\\contract\\c054.pdf",
+      "page": 3,
+      "pixels_over_12": 62,
+      "max_delta": 13,
+      "review": "Visually compared: faint pixels at old logo boundaries or isolated antialiasing pixels; no body/layout changes."
+    },
+    {
+      "path": "public\\docs\\contract\\c075.pdf",
+      "page": 1,
+      "pixels_over_12": 12,
+      "max_delta": 21,
+      "review": "Visually compared: faint pixels at old logo boundaries or isolated antialiasing pixels; no body/layout changes."
+    }
+  ],
+  "failures": []
+}

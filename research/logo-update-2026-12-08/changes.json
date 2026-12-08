@@ -1,0 +1,700 @@
+[
+  {
+    "path": "public/docs/contract/c001.hwpx",
+    "name": "12-03-03 경기도교육청 계약업무 개선사항(재무관리과 2025.2)",
+    "category": "계약",
+    "before_sha256": "d4c189002132c3d3489e3a3837f0f3b6c919aa86367c15a352b43255e478e9d0",
+    "after_sha256": "a78ea6e3baeb0bbe51a9459b91a6d757e7c53230f5b802f33aac89a7b7714175",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image1.jpg",
+      "BinData/image2.bmp",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/contract/c002.pdf",
+    "name": "2024년 10월 하반기 적용 시중노임단가 안내 및 최저임금 준수 철저(재무관리과 2024)",
+    "category": "계약",
+    "before_sha256": "1cb1a2f6a9b916d1ae09aa53c037bbb095afe67407eeb9b7e49200aec04fe1e6",
+    "after_sha256": "df658ce9399b94cc32f3991c33a60107c7bcd031b38ec5cbf25a9e14bb2ab9f6",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/contract/c004.pdf",
+    "name": "2026년 상반기 적용 시중노임단가 안내 및 최저임금 준수 철저(재무관리과, 2026. 01.)",
+    "category": "계약",
+    "before_sha256": "e290b51ef0a508d4636244269919fc927d441e825126603303a579b66edb962c",
+    "after_sha256": "cb54d2ad9ff42496a36e1895bea6d5fc8481354923c7033b3c8d05fe62d40d7e",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/contract/c015.hwpx",
+    "name": "5. 계약(2025년 버전)",
+    "category": "계약",
+    "before_sha256": "927c6172fe70d96e6608374359c528fdc3587905708d1b42afcce04d0d964cec",
+    "after_sha256": "196ee20f042ddbb169b04509336e9e41c51c7d299514a6ea8ef6d3c0f4d68193",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image40.bmp"
+    ]
+  },
+  {
+    "path": "public/docs/contract/c027.hwpx",
+    "name": "13-02-08 물품선정위원회 운영 기준(2025. 4.)",
+    "category": "계약",
+    "before_sha256": "9b0072d3f02e7eb3392af26d04fd2d0f35d93f086fe31d1664f6902c273a6447",
+    "after_sha256": "dd6601753cf853af93a5f76cdcbcba7c6a66a5d9ee88fbe6ecad7ebdb060ce53",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image1.JPG",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/contract/c029.pdf",
+    "name": "13-02-11 경기도교육청 계약심사 대상 정비 및 효율화 추진계획 알림",
+    "category": "계약",
+    "before_sha256": "847988b92bbadf537f134e1759903934a58841579ed8b167e00298dbb49f523b",
+    "after_sha256": "4b6b868a230a0b3bc05ebef31bfbc775be1c83fb1cddd0cd213e31a1d3a98e49",
+    "pdf_pages": [
+      1,
+      3
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/contract/c030.hwpx",
+    "name": "13-02-12 경기도 일상감사 지침 개정",
+    "category": "계약",
+    "before_sha256": "1aca9f2fd7c6759af46f867a5a67150487e60215c4b1b05443cc7f92ae323e0e",
+    "after_sha256": "7ae1ecb39d56db28496d4eac3989b04d02e7d798377ac46ae3b160600eb0242a",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image7.JPG"
+    ]
+  },
+  {
+    "path": "public/docs/contract/c032.pdf",
+    "name": "13-02-15 2025 현장체험학습 안전매뉴얼[융합교육정책과 2025. 2.]",
+    "category": "계약",
+    "before_sha256": "9e14c75f1a48b63f12181fb6e6350ce5ff6775e4743d117699388f750d820a6a",
+    "after_sha256": "747318a2f4c1ebc848a401836fcc0a4a1576aa605e1afa6a668b4b4f771fc2ad",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/contract/c054.pdf",
+    "name": "13-03-27 지역경제 활성화 방안 추진 계획 알림",
+    "category": "계약",
+    "before_sha256": "64b1aa3751a86a44fc6250f7e8545586ba9b5a12a58ffb6114e9c2477417d126",
+    "after_sha256": "4dbf4261d8d3989fbb8753978fdf6ed13ce23c8fc52827428fab9d573a37db1b",
+    "pdf_pages": [
+      1,
+      3,
+      4,
+      7,
+      11
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/contract/c055.hwpx",
+    "name": "13-03-28 경기도교육청 계약업무 개선사항(재무관리과, 2025. 2.)",
+    "category": "계약",
+    "before_sha256": "46af118eb4760225c4a906a6968fdb3ce14abae6f513a1e26565c06f4db54562",
+    "after_sha256": "2be916103cea0a14fdc4c94a737933fc1e1eeffded8e28bf82d7bee54bdb6c4a",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image1.JPG",
+      "BinData/image2.BMP",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/contract/c072.pdf",
+    "name": "13-04-04 지방계약법 시행령 수의계약 등 한시적 특례 적용기간 연장 안내",
+    "category": "계약",
+    "before_sha256": "2c1cc576429879d0f442df6ed5579bd3079dbffc1ad5f9303d168131982de0e3",
+    "after_sha256": "74c403b81918e42502cb282981d2db8c58211c73740fdcf32f6b010622d61eb8",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/contract/c073.hwpx",
+    "name": "13-04-05 2024년 경기도교육청 클린계약 운영계획",
+    "category": "계약",
+    "before_sha256": "9f0f6ca968b6125fb43d911175d9f098f9712caeac2e3a2827e82b9d29975a1b",
+    "after_sha256": "25e2d61e7c90d20d363894770679b40cce7e046fd53d14ffbf3a8e7862c38b8f",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image10.JPG",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/contract/c075.pdf",
+    "name": "13-05-01 2026년 경기도교육청 중대재해 예방 기본계획",
+    "category": "계약",
+    "before_sha256": "1d9e13276aef636a507a553b44c9c316217bc8fc9a04f1e9cff38ae3621a6283",
+    "after_sha256": "419eba6735f85d300d6872d8c685caf0a803f93f7bef41972fbaafe832f55d6b",
+    "pdf_pages": [
+      1,
+      8
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/contract/c086.hwpx",
+    "name": "13-05-13 공사근로자 노무비 구분관리 및 지급확인제 실무요령(개정)",
+    "category": "계약",
+    "before_sha256": "5d8b8027247dfbdfabaa45b0713fe87c9789e54b9d28036c558c9858bb0e9cec",
+    "after_sha256": "5ca824d55997efc1b2cb13c71c66bd7ef40d4b49e8ada964a1a59be586c217f1",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image1.bmp",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/contract/c087.hwpx",
+    "name": "13-05-14 (공문) 학교 시설공사 공공요금(수도광열비) 징수 기준 개선 알림(시설과 2025.11.25.)",
+    "category": "계약",
+    "before_sha256": "0b80a5f41f043b2904d740163adab4b8aa60d99d787855391f24cd09b3bf911c",
+    "after_sha256": "994e39da1446a0d361dd5cb701f5c8c328aaba3149e4e734efd8e499f1f9e001",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image1.JPG",
+      "BinData/image3.JPG",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/contract/c105.hwpx",
+    "name": "13-05-32 2026년 학교 내 공사장 화재 안전관리 강화 대책 알림(2025. 12.)",
+    "category": "계약",
+    "before_sha256": "4dcaba75d90aec063234d81fe88e05bd5941859cbbd5da97046905a9bbfe9a19",
+    "after_sha256": "9821612c56f9d5710218f43d26d2299397dffc7bc36b9c689f723ca6fd26bb57",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image2.JPG",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/contract/c114.hwpx",
+    "name": "13-06-05 2024세입세출외현금관리요령(2024.3.)",
+    "category": "계약",
+    "before_sha256": "aa4e07e09d5dd27a790eada2ca890c07cdc589b1e3d4e9afcbcf3b90b3cd583c",
+    "after_sha256": "060d97d4f94339149ca49a84864075f59eb79d1ed81e3f867159e2089c2b13ba",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image1.bmp",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/expense/eopmu-ganso.pdf",
+    "name": "학교회계 업무 간소화를 위한 개선사항 알림",
+    "category": "지출",
+    "before_sha256": "d196c76590f1ecbbca5afc4e3fb4377846f15c75e20003bb6355e078368f0756",
+    "after_sha256": "ef2b370f798ec568237bd5f2ad20c1d9562044081439c167c844855cb957d26e",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/expense/gongmujik-imgeum-2026.pdf",
+    "name": "2026 교육공무직 임금 지급기준",
+    "category": "지출",
+    "before_sha256": "593cf243a10844a631d084dd1eabf3d62ccf599e7875c3e03c39e51847c0e7d3",
+    "after_sha256": "6f89e1e2476e2af6ca401f71768a6b78bb442531a0f78b5c4b142ddc563b6d53",
+    "pdf_pages": [
+      1,
+      3
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/expense/jichul-improve-2024.hwpx",
+    "name": "학교회계 지출업무 개선 방안",
+    "category": "지출",
+    "before_sha256": "f5e3a09f58d143db0a4c5b717df935864d90fdd24ae839c344248605d6d51796",
+    "after_sha256": "79ce29d1adab0b1e61e5dd4fea0ba8c48b12260a25637ae132dfd8a93b9fb242",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image1.jpg",
+      "BinData/image2.jpg",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/expense/k-edufine-2024.pdf",
+    "name": "K-에듀파인 기능개선 안내",
+    "category": "지출",
+    "before_sha256": "bfb36a884734ea15db06cc0d75697ecf7b1c104ccbdf27730c9812ccb6c667b5",
+    "after_sha256": "b1837ff0a301b58a4c7fbabe3e7c3f12deb873f4b45c3339a859193c655190ae",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/expense/yesan-jichim-2026.pdf",
+    "name": "2026 학교회계 예산편성 기본지침",
+    "category": "지출",
+    "before_sha256": "c1178acc7c8f9d0c85f4504798265498d05d0f022db459e5872dda2c2650dc13",
+    "after_sha256": "084d45e2bf2426a350e86b9d2a2aff3c2cde8fa45381afdfc96ab28ebcd44ee2",
+    "pdf_pages": [
+      1,
+      21
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/expense/yesan-teukbyeol-2026.pdf",
+    "name": "2026 교육비특별회계 예산편성 기본지침 [기관용]",
+    "category": "지출",
+    "before_sha256": "9fe3dfdfa914b3a217b7f1433e947bd16d53ec30fe22a29d1ab9ed2abfa1085a",
+    "after_sha256": "1b5cb15540edd24c0341a4583f76264844033da8f4d6432a4b5d4c06662f73a4",
+    "pdf_pages": [
+      1,
+      7,
+      395
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/gongtong/admin-manual-2026.pdf",
+    "name": "2026 학교 업무매뉴얼 행정",
+    "category": "행정공통",
+    "before_sha256": "f5e71081ad09815911a6fcb691eb9136660ae27f4055f3a6fb480fa5c5bdf91f",
+    "after_sha256": "1c66c83a42d3cda553e7cab988e05114ae41260f01ea13009c603078f9a49a3d",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/gongtong/press-form-2026.hwp",
+    "name": "2026 보도자료 서식",
+    "category": "행정공통",
+    "before_sha256": "d57a7464e6eec7b72bccb94f03224d9e63f92833e64e314c4212803d6731ad91",
+    "after_sha256": "230be2c2e2c952420af70273859951ff031159225bbbe943169837769b0dba48",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0002.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/gongtong/press-guide.pdf",
+    "name": "보도자료 제출절차 및 유의사항",
+    "category": "행정공통",
+    "before_sha256": "9b1fbb783d141f387c9f9b1ec6ac4f827660d7d6f0b90384b9422deaa35a87c6",
+    "after_sha256": "3d712125eb8df95ce9fffc915f8e163c18d00f973883f7c864432162240840d2",
+    "pdf_pages": [
+      2,
+      3
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/gongtong/sinmungo-manual.hwpx",
+    "name": "국민신문고 민원 처리 매뉴얼",
+    "category": "행정공통",
+    "before_sha256": "de0818848caee31a35d043a63f5ca2c87e047c37012f033fa68e9d2af8a772e5",
+    "after_sha256": "57d4289103a847a6f2e4f836a3e31c18132c653986477e7691d0189e59984f72",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image21.BMP"
+    ]
+  },
+  {
+    "path": "public/docs/property/p035.hwp",
+    "name": "2024년도 경기도교육청 정기 재물조사 지침[재무관리과 2025.1]",
+    "category": "물품·재산",
+    "before_sha256": "9820396d1fe434703634256ad4c7238f7c5948d7c2a53d9a8adc91cc1372dcf4",
+    "after_sha256": "e60d740c257f1050cde45af3a1449af2356ef90f605a7c778f776f660a8eaeec",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/property/p050.hwpx",
+    "name": "2024년도 전자태그(RFID) 기반 물품관리시스템 구축 사업 계획 [재무관리과 2023.12.]",
+    "category": "물품·재산",
+    "before_sha256": "0fc346d8d25c8e84bb9ca40e1cc770923ed84c31eaa0d91e7b14a4f366a9797f",
+    "after_sha256": "5c82274912079433b26d821688a5a5a02f8adf0c8ca573ec2ea4e5fc55bb9b00",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image1.bmp",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/property/p052.hwp",
+    "name": "물품선정위원회 운영 기준 [재무관리과 2024.12.]",
+    "category": "물품·재산",
+    "before_sha256": "ec789af5d73f6d770a185aa30bf203ead46b52da3a8f708cd2ac3cb73fdf90bc",
+    "after_sha256": "ba4acf64735acd98d6d38d71c088107ecd0b33947d4d98166a1e591c20b752a2",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.jpg",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/property/p056.hwp",
+    "name": "참고_물품선정위원회 운영 기준",
+    "category": "물품·재산",
+    "before_sha256": "4efea22c580059090d64ca54841c5329183d956f8dc70fae185c7ed987832d4e",
+    "after_sha256": "ccec6315c7ecba65262a7207d171f055306018147df70b41a9cdbcee9c8985d2",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.bmp",
+      "BinData/BIN0002.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/property/p058.pdf",
+    "name": "2022.12.31. 채권 관리 업무 편람(개정판)",
+    "category": "물품·재산",
+    "before_sha256": "81e45e1b2d32014db0b492a00f538236e3a8af5f30bec147104c8223e2eb84e4",
+    "after_sha256": "6b1d47696d40b91b026584b982592e545bdef9df0e1d1dc333e82bc9592b6fef",
+    "pdf_pages": [
+      1,
+      107
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/property/p071.pdf",
+    "name": "경기도 31개 시군 건축조례(차양 및 비가람시설) 개정 결과 안내",
+    "category": "물품·재산",
+    "before_sha256": "f03b42e73b2900f6082b81ae5b29999d4581958973c332fd767fb613056f5e53",
+    "after_sha256": "001709d33c06b97a57caa849cc7cc7b992448b3467617f41715e661e985c7d5c",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/property/p088.pdf",
+    "name": "공유재산(매점 및 자동판매기) 우선 사용허가 유의사항 알림",
+    "category": "물품·재산",
+    "before_sha256": "c1af9fd4de1dec8577cc4f7e18001ddfd32e568f5d43b66bb418d0d7ce075082",
+    "after_sha256": "f19fe33985357381e31a79cb0f4bd999e4591c2a213dfe563874db77d7e1a687",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/salary-official/o006.pdf",
+    "name": "2026 공립 유·초·중등·특수 학교 계약제 교원 운영 지침(2026.1월 개정판)",
+    "category": "공무원급여",
+    "before_sha256": "0a8cbac1d6553cc2f5a74234eb58f9c4e9c2dfaec93c8015d22143974d6d6712",
+    "after_sha256": "6afe4a2a8825f14d931d69d66c433fe177d868a875d0f64ddc078103e035bc80",
+    "pdf_pages": [
+      1,
+      107
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/salary-official/o022.pdf",
+    "name": "경기도교육감 소속 지방공무원 업무대행제도 운영 계획(2026.1.)",
+    "category": "공무원급여",
+    "before_sha256": "871ce521f006591c9a13d63895052de64a80413800bca37aa4e38b57accb4c4c",
+    "after_sha256": "a41fc6dc7e572336f4d0e65c31d1d1129e8350b5eac96f52315908d8e9d7b01f",
+    "pdf_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/salary-official/o031.pdf",
+    "name": "2022년 단체(임금)협약 안내",
+    "category": "공무원급여",
+    "before_sha256": "fbb66e183c60f9ec310fbc107fe5f1516e98179f5efb078347cad12806fb7626",
+    "after_sha256": "7824e3b4da4ba2c145959d487495239d0fc3c76dfe698cb418fb01d0473254fd",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/salary-official/o040.pdf",
+    "name": "채권 관리업무 편람(2022.12.31.)",
+    "category": "공무원급여",
+    "before_sha256": "22375488510cb3e3d212466e4aaa2551c90462527666709dc786cc62feab9693",
+    "after_sha256": "819d52a5de6c12cd794cbf5f704a7e08b2824915ca49ab4717e99d39a0c10481",
+    "pdf_pages": [
+      1,
+      107
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/salary-worker/w007.pdf",
+    "name": "교육공무직원 급여 업무 매뉴얼(2025)",
+    "category": "공무직급여",
+    "before_sha256": "39987c0434b694895527e71629207e391914c6f27ba70cdfa6f5e860b412dfc3",
+    "after_sha256": "64fd3f077fdec43a5e5f56c4934a054dcefce980ecbb22fe6641465054ff0912",
+    "pdf_pages": [
+      6,
+      126
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/salary-worker/w014.pdf",
+    "name": "교육공무직원 복무제도 안내(2026).",
+    "category": "공무직급여",
+    "before_sha256": "03362505c7ae6b6ac732330a0df221a4dc143ea72f1cbec668cc5d05806a83cd",
+    "after_sha256": "8b83afae9f733a35fc07c132df3ef582c8c64496db3f93dc79300c0a158a9940",
+    "pdf_pages": [
+      1
+    ],
+    "image_parts": []
+  },
+  {
+    "path": "public/docs/salary-worker/w016.hwp",
+    "name": "교육공무직원 임금 지급기준 변경안(2025)",
+    "category": "공무직급여",
+    "before_sha256": "6fb028e791e8897a8e3649d63caf3fc453c2375f56ccdf63599442df569483aa",
+    "after_sha256": "608888f57c9f8152669657194ed1a89ecef54ae1c995c6ef420000d8615ffa09",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w017.hwp",
+    "name": "교육공무직원 임금 지급기준(2026)",
+    "category": "공무직급여",
+    "before_sha256": "2ed5a0c121b4d7291b783156ac38d69556181f2d969b0eeaed84323642e0f0eb",
+    "after_sha256": "b0e58fc58d3b9d3e01565d1143d66ba81a7d616995f87c0f62962162abbd1d83",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w028.hwpx",
+    "name": "2025년 경기도교육청-전국학교비정규직연대회의 단체협약서",
+    "category": "공무직급여",
+    "before_sha256": "83c0e5c6518729ca9e4214435803d721f378a7ffd0311b236441e7e07dd3df1d",
+    "after_sha256": "cf45af070cdb4faf5e3f82c9678988b928ba4adb7776b344ab2310353b4cc164",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image1.BMP",
+      "BinData/image2.BMP",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w030.hwp",
+    "name": "2026년도 경기도교육청 교육공무직원 임금 지급기준",
+    "category": "공무직급여",
+    "before_sha256": "7bbe147bcefc23c40d4e2b0e2600bcc574441bd9136b25bfed769f5e296b4792",
+    "after_sha256": "57847cb8ccb2860bf56b873a26eb01ae458ff8f95df696fef9408c9d968a7c8d",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w031.hwpx",
+    "name": "경기도교육청 교육공무직원 취업규칙(2025.11.1.시행)",
+    "category": "공무직급여",
+    "before_sha256": "022036bf443811a334ad0052490b87500e2e3228052bcf006cda6c8f7dc8dd48",
+    "after_sha256": "9ead6af887c7af187981682dba87541a5965120acf9c12401cd2f18357ba6bfa",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image2.BMP",
+      "BinData/image1.BMP",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w032.hwp",
+    "name": "경기도교육청 특수운영직군 취업규칙(2025.11.1.시행)",
+    "category": "공무직급여",
+    "before_sha256": "159c2c48c411ce33a3b4436541e264e18ea3882785759445711ef7fee440b8b7",
+    "after_sha256": "84a194750ef1adb86045d75af6c887cca418d5cf3148c54b71acdc972dd02409",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.bmp",
+      "BinData/BIN0002.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w034.hwp",
+    "name": "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획",
+    "category": "공무직급여",
+    "before_sha256": "717bec6ca8c8f846c86fa9a86e54fed5ba0b3d9692dcef9a37bc009a87b58123",
+    "after_sha256": "bc2f318e7089ab2b3c9da10d4e6fee7487db013b9884bf8f4509df643a104fa7",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.bmp",
+      "BinData/BIN0002.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w046.hwpx",
+    "name": "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획(2025.10.)",
+    "category": "공무직급여",
+    "before_sha256": "c6297d9df8f00e2e9dbb7a06c0388b0d761582cbd74cb46bc9779bb01b6ce44f",
+    "after_sha256": "7282ba8ac4871fdf4e4eeb42106a7901a0e5930276a7afd14b407eaa3efbb16b",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image2.BMP",
+      "BinData/image1.BMP",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w047.hwp",
+    "name": "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획(시행)",
+    "category": "공무직급여",
+    "before_sha256": "3192f8fdcb2eeed42bd7b43655c0d4e370303720f1aab6f1a55ebe836bf84517",
+    "after_sha256": "56652546b5a56d1dacaa28c47f98c216ab212588d5cd1baf1ec0e6c0116d06ce",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.bmp",
+      "BinData/BIN0002.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w048.hwp",
+    "name": "2026년 경기도교육청 특수운영직군(시설미화원) 세부 운영계획",
+    "category": "공무직급여",
+    "before_sha256": "151b1417470d68685cd7326e25c1a1bec7025b7fe6c260561e36334cb371476d",
+    "after_sha256": "8d13b4b8112224a0a5b2a1a94f6950d867eb85aa313970cf7b6e40baad4ee233",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.png",
+      "BinData/BIN0002.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w049.hwp",
+    "name": "2026년 경기도교육청 특수운영직군(시설미화원) 세부운영계획",
+    "category": "공무직급여",
+    "before_sha256": "9b7cc215fecdb10e8294392e6a6db71d1bf3cc65702b8ce35032f1a00803efd4",
+    "after_sha256": "e4816516630e9a3f67694045ff69716f5d4ccb2c4358e4d7b3ccde4d93ecf051",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.png",
+      "BinData/BIN0002.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w050.hwpx",
+    "name": "2026년 교육공무직원 인사·복무 운영 관리 계획(2026.03.)",
+    "category": "공무직급여",
+    "before_sha256": "8a7cb0731089767a5dc20ea056f09a547c0a31ee756feeee9be9f5e4d185cfc9",
+    "after_sha256": "42ab1542fc64783ac4bee85a7e10434681fb82fcab952771d10b17de61aeff02",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image27.bmp",
+      "BinData/image26.bmp",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w054.hwp",
+    "name": "경기도교육청 교육공무직원 공정채용 업무 지침(2026.3.1.)",
+    "category": "공무직급여",
+    "before_sha256": "a22ddc78a2e1cf7cfd97f4a7819d25c6cf7d0c7d151c367138dca179766f19c5",
+    "after_sha256": "38ce3488fdd1b1dc3455e4a3aa24301cd7b4cb6ed2a6f66197d7d54c120ecff0",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0003.bmp",
+      "BinData/BIN0004.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w055.hwpx",
+    "name": "경기도교육청 교육공무직원 인력풀 운영계획(시행용) 2024.6.",
+    "category": "공무직급여",
+    "before_sha256": "3c7a0ed32a8b49d6731ca360e07d7d6b1521658801dcb1be4302edb9a61afad4",
+    "after_sha256": "293e872425fd34b535b057487eaf0b4c7e45efea7781bb0e0fedd7361c2920c5",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/image2.BMP",
+      "BinData/image1.BMP",
+      "Preview/PrvImage.png"
+    ]
+  },
+  {
+    "path": "public/docs/salary-worker/w073.odt",
+    "name": "2026년 경기도교육청 생활임금 안내",
+    "category": "공무직급여",
+    "before_sha256": "9a1ddfee344b3236e8e5d3502fd87b923366b4c6c8e68162a7d48bed362cddcf",
+    "after_sha256": "9d47564043003e7362174b3d8dcfc264a44e3e57b8ffaf1e9858835a1203561c",
+    "pdf_pages": [],
+    "image_parts": [
+      "Pictures/EMB00005f2c090f..jpg"
+    ]
+  },
+  {
+    "path": "public/docs/welfare/w005.hwp",
+    "name": "2026학년도 기간제교원 맞춤형복지제도 업무처리 기준",
+    "category": "복지",
+    "before_sha256": "a8a742fee3808a05c9adfc713ff8ba879d8025e48060a63c93666135902c8634",
+    "after_sha256": "febf8a66db0238d638d852ab1d6322021e56b80248983481dbdbca935debc6cc",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.bmp",
+      "PrvImage"
+    ]
+  },
+  {
+    "path": "public/docs/welfare/w006.hwp",
+    "name": "2026년 사립학교 교육공무직원 맞춤형복지 업무처리 기준",
+    "category": "복지",
+    "before_sha256": "56fd4e12f0cc721a86ab678d9197686300e3d94b1b16842b7592a2e4d646fca1",
+    "after_sha256": "a32c8197efa356167a90917b5f2d700536184ac70c443dee13859ec013513b00",
+    "pdf_pages": [],
+    "image_parts": [
+      "BinData/BIN0001.bmp",
+      "PrvImage"
+    ]
+  }
+]

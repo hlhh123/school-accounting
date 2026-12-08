@@ -278,7 +278,7 @@ export const guides: Record<string, Guide> = {
               },
               {
                 name: "2026 학교회계 예산편성 기본지침",
-                file: "yesan-jichim-2026.pdf",
+                file: "yesan-jichim-2026.pdf?v=20261208-logo",
                 download: "2026학년도 학교회계 예산편성 기본지침-최종.pdf",
                 kind: "pdf",
               },
@@ -294,19 +294,19 @@ export const guides: Record<string, Guide> = {
             items: [
               {
                 name: "2026 학교회계 예산편성 기본지침",
-                file: "yesan-jichim-2026.pdf",
+                file: "yesan-jichim-2026.pdf?v=20261208-logo",
                 download: "2026학년도 학교회계 예산편성 기본지침-최종.pdf",
                 kind: "pdf",
               },
               {
                 name: "2026 교육비특별회계 예산편성 기본지침 [기관용]",
-                file: "yesan-teukbyeol-2026.pdf",
+                file: "yesan-teukbyeol-2026.pdf?v=20261208-logo",
                 download: "2026년도 경기도교육비특별회계 예산편성 기본지침.pdf",
                 kind: "pdf",
               },
               {
                 name: "학교회계 지출업무 개선 방안",
-                file: "jichul-improve-2024.hwpx",
+                file: "jichul-improve-2024.hwpx?v=20261208-logo",
                 download: "학교회계 지출업무 개선 방안(재무관리과 2024).hwpx",
                 kind: "hwp",
               },
@@ -376,7 +376,7 @@ export const guides: Record<string, Guide> = {
             items: [
               {
                 name: "2026 교육공무직 임금 지급기준",
-                file: "gongmujik-imgeum-2026.pdf",
+                file: "gongmujik-imgeum-2026.pdf?v=20261208-logo",
                 download:
                   "2026년 경기도교육청 교육공무직원 임금 지급기준 안내(노사협력과, 2026. 3.).pdf",
                 kind: "pdf",
@@ -393,14 +393,14 @@ export const guides: Record<string, Guide> = {
             items: [
               {
                 name: "K-에듀파인 기능개선 안내",
-                file: "k-edufine-2024.pdf",
+                file: "k-edufine-2024.pdf?v=20261208-logo",
                 download:
                   "K-에듀파인 선진화 구현 2024년 중점과제 사업 기능개선 사항 안내(교육정보화과 2025).pdf",
                 kind: "pdf",
               },
               {
                 name: "학교회계 업무 간소화를 위한 개선사항 알림",
-                file: "eopmu-ganso.pdf",
+                file: "eopmu-ganso.pdf?v=20261208-logo",
                 download: "학교회계 업무 간소화를 위한 개선사항 알림.pdf",
                 kind: "pdf",
               },
@@ -829,7 +829,7 @@ export const guides: Record<string, Guide> = {
                 },
                 {
                   name: "13-02-08 물품선정위원회 운영 기준(2025. 4.)",
-                  file: "c027.hwpx",
+                  file: "c027.hwpx?v=20261208-logo",
                   download: "13-02-08 물품선정위원회 운영 기준(2025. 4.).hwpx",
                   kind: "hwp",
                 },
@@ -841,13 +841,13 @@ export const guides: Record<string, Guide> = {
                 },
                 {
                   name: "13-02-11 경기도교육청 계약심사 대상 정비 및 효율화 추진계획 알림",
-                  file: "c029.pdf",
+                  file: "c029.pdf?v=20261208-logo",
                   download: "13-02-11 경기도교육청 계약심사 대상 정비 및 효율화 추진계획 알림.pdf",
                   kind: "pdf",
                 },
                 {
                   name: "13-02-12 경기도 일상감사 지침 개정",
-                  file: "c030.hwpx",
+                  file: "c030.hwpx?v=20261208-logo",
                   download: "13-02-12 경기도 일상감사 지침 개정.hwpx",
                   kind: "hwp",
                 },
@@ -859,7 +859,7 @@ export const guides: Record<string, Guide> = {
                 },
                 {
                   name: "13-02-15 2025 현장체험학습 안전매뉴얼[융합교육정책과 2025. 2.]",
-                  file: "c032.pdf",
+                  file: "c032.pdf?v=20261208-logo",
                   download: "13-02-15 2025 현장체험학습 안전매뉴얼[융합교육정책과 2025. 2.].pdf",
                   kind: "pdf",
                 },
@@ -984,13 +984,13 @@ export const guides: Record<string, Guide> = {
                 },
                 {
                   name: "13-03-27 지역경제 활성화 방안 추진 계획 알림",
-                  file: "c054.pdf",
+                  file: "c054.pdf?v=20261208-logo",
                   download: "13-03-27 지역경제 활성화 방안 추진 계획 알림.pdf",
                   kind: "pdf",
                 },
                 {
                   name: "13-03-28 경기도교육청 계약업무 개선사항(재무관리과, 2025. 2.)",
-                  file: "c055.hwpx",
+                  file: "c055.hwpx?v=20261208-logo",
                   download: "13-03-28 경기도교육청 계약업무 개선사항(재무관리과, 2025. 2.).hwpx",
                   kind: "hwp",
                 },
@@ -1061,13 +1061,13 @@ export const guides: Record<string, Guide> = {
               items: [
                 {
                   name: "13-04-04 지방계약법 시행령 수의계약 등 한시적 특례 적용기간 연장 안내",
-                  file: "c072.pdf",
+                  file: "c072.pdf?v=20261208-logo",
                   download: "13-04-04 지방계약법 시행령 수의계약 등 한시적 특례 적용기간 연장 안내.pdf",
                   kind: "pdf",
                 },
                 {
                   name: "13-04-05 2024년 경기도교육청 클린계약 운영계획",
-                  file: "c073.hwpx",
+                  file: "c073.hwpx?v=20261208-logo",
                   download: "13-04-05 2024년 경기도교육청 클린계약 운영계획.hwpx",
                   kind: "hwp",
                 },
@@ -1090,7 +1090,7 @@ export const guides: Record<string, Guide> = {
               items: [
                 {
                   name: "13-05-01 2026년 경기도교육청 중대재해 예방 기본계획",
-                  file: "c075.pdf",
+                  file: "c075.pdf?v=20261208-logo",
                   download: "13-05-01 2026년 경기도교육청 중대재해 예방 기본계획.pdf",
                   kind: "pdf",
                 },
@@ -1120,13 +1120,13 @@ export const guides: Record<string, Guide> = {
                 },
                 {
                   name: "13-05-13 공사근로자 노무비 구분관리 및 지급확인제 실무요령(개정)",
-                  file: "c086.hwpx",
+                  file: "c086.hwpx?v=20261208-logo",
                   download: "13-05-13 공사근로자 노무비 구분관리 및 지급확인제 실무요령(개정).hwpx",
                   kind: "hwp",
                 },
                 {
                   name: "13-05-14 (공문) 학교 시설공사 공공요금(수도광열비) 징수 기준 개선 알림(시설과 2025.11.25.)",
-                  file: "c087.hwpx",
+                  file: "c087.hwpx?v=20261208-logo",
                   download: "13-05-14 (공문) 학교 시설공사 공공요금(수도광열비) 징수 기준 개선 알림(시설과 2025.11.25.).hwpx",
                   kind: "hwp",
                 },
@@ -1204,7 +1204,7 @@ export const guides: Record<string, Guide> = {
                 },
                 {
                   name: "13-05-32 2026년 학교 내 공사장 화재 안전관리 강화 대책 알림(2025. 12.)",
-                  file: "c105.hwpx",
+                  file: "c105.hwpx?v=20261208-logo",
                   download: "13-05-32 2026년 학교 내 공사장 화재 안전관리 강화 대책 알림(2025. 12.).hwpx",
                   kind: "hwp",
                 },
@@ -1245,7 +1245,7 @@ export const guides: Record<string, Guide> = {
                 },
                 {
                   name: "13-06-05 2024세입세출외현금관리요령(2024.3.)",
-                  file: "c114.hwpx",
+                  file: "c114.hwpx?v=20261208-logo",
                   download: "13-06-05 2024세입세출외현금관리요령(2024.3.).hwpx",
                   kind: "hwp",
                 },
@@ -1268,13 +1268,13 @@ export const guides: Record<string, Guide> = {
               items: [
                 {
                   name: "12-03-03 경기도교육청 계약업무 개선사항(재무관리과 2025.2)",
-                  file: "c001.hwpx",
+                  file: "c001.hwpx?v=20261208-logo",
                   download: "12-03-03 경기도교육청 계약업무 개선사항(재무관리과 2025.2).hwpx",
                   kind: "hwp",
                 },
                 {
                   name: "2024년 10월 하반기 적용 시중노임단가 안내 및 최저임금 준수 철저(재무관리과 2024)",
-                  file: "c002.pdf",
+                  file: "c002.pdf?v=20261208-logo",
                   download: "2024년 10월 하반기 적용 시중노임단가 안내 및 최저임금 준수 철저(재무관리과 2024).pdf",
                   kind: "pdf",
                 },
@@ -1286,7 +1286,7 @@ export const guides: Record<string, Guide> = {
                 },
                 {
                   name: "2026년 상반기 적용 시중노임단가 안내 및 최저임금 준수 철저(재무관리과, 2026. 01.)",
-                  file: "c004.pdf",
+                  file: "c004.pdf?v=20261208-logo",
                   download: "2026년 상반기 적용 시중노임단가 안내 및 최저임금 준수 철저(재무관리과, 2026. 01.).pdf",
                   kind: "pdf",
                 },
@@ -1321,7 +1321,7 @@ export const guides: Record<string, Guide> = {
               items: [
                 {
                   name: "5. 계약(2025년 버전)",
-                  file: "c015.hwpx",
+                  file: "c015.hwpx?v=20261208-logo",
                   download: "5. 계약(2025년 버전).hwpx",
                   kind: "hwp",
                 },
@@ -1537,7 +1537,7 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "2026 공립 유·초·중등·특수 학교 계약제 교원 운영 지침(2026.1월 개정판)",
-                    file: "o006.pdf",
+                    file: "o006.pdf?v=20261208-logo",
                     download: "06-01 2026 공립 유·초·중등·특수 학교 계약제 교원 운영 지침(2026.1월 개정판).pdf",
                     kind: "pdf",
                   },
@@ -1637,7 +1637,7 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "경기도교육감 소속 지방공무원 업무대행제도 운영 계획(2026.1.)",
-                    file: "o022.pdf",
+                    file: "o022.pdf?v=20261208-logo",
                     download: "08-02-11 경기도교육감 소속 지방공무원 업무대행제도 운영 계획(2026.1.).pdf",
                     kind: "pdf",
                   },
@@ -1679,7 +1679,7 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "2022년 단체(임금)협약 안내",
-                    file: "o031.pdf",
+                    file: "o031.pdf?v=20261208-logo",
                     download: "08-02-19 2022년 단체(임금)협약 안내.pdf",
                     kind: "pdf",
                   },
@@ -1725,7 +1725,7 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "채권 관리업무 편람(2022.12.31.)",
-                    file: "o040.pdf",
+                    file: "o040.pdf?v=20261208-logo",
                     download: "08-04-05 채권 관리업무 편람(2022.12.31.).pdf",
                     kind: "pdf",
                   },
@@ -2048,13 +2048,13 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "교육공무직원 급여 업무 매뉴얼(2025)",
-                    file: "w007.pdf",
+                    file: "w007.pdf?v=20261208-logo",
                     download: "[매뉴얼] 교육공무직원 급여 업무 매뉴얼(2025).pdf",
                     kind: "pdf",
                   },
                   {
                     name: "교육공무직원 복무제도 안내(2026).",
-                    file: "w014.pdf",
+                    file: "w014.pdf?v=20261208-logo",
                     download: "[지침] 교육공무직원 복무제도 안내(2026)..pdf",
                     kind: "pdf",
                   },
@@ -2066,19 +2066,19 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "교육공무직원 임금 지급기준 변경안(2025)",
-                    file: "w016.hwp",
+                    file: "w016.hwp?v=20261208-logo",
                     download: "[지침] 교육공무직원 임금 지급기준 변경안(2025).hwp",
                     kind: "hwp",
                   },
                   {
                     name: "교육공무직원 임금 지급기준(2026)",
-                    file: "w017.hwp",
+                    file: "w017.hwp?v=20261208-logo",
                     download: "[지침] 교육공무직원 임금 지급기준(2026).hwp",
                     kind: "hwp",
                   },
                   {
                     name: "2026년 경기도교육청 생활임금 안내",
-                    file: "w073.odt",
+                    file: "w073.odt?v=20261208-logo",
                     download: "2026년 경기도교육청 생활임금 안내.odt",
                     kind: "odt",
                   },
@@ -2099,13 +2099,13 @@ export const guides: Record<string, Guide> = {
               type: "files",
               dir: "salary-worker",
               items: [
-                { name: "2025년 경기도교육청-전국학교비정규직연대회의 단체협약서", file: "w028.hwpx", download: "2025년 경기도교육청-전국학교비정규직연대회의 단체협약서.hwpx", kind: "hwp" },
+                { name: "2025년 경기도교육청-전국학교비정규직연대회의 단체협약서", file: "w028.hwpx?v=20261208-logo", download: "2025년 경기도교육청-전국학교비정규직연대회의 단체협약서.hwpx", kind: "hwp" },
                 { name: "2026년 경기도교육청 교육공무직원 급여 업무 매뉴얼", file: "w029.pdf", download: "2026년 경기도교육청 교육공무직원 급여 업무 매뉴얼.pdf", kind: "pdf" },
-                { name: "2026년도 경기도교육청 교육공무직원 임금 지급기준", file: "w030.hwp", download: "2026년도 경기도교육청 교육공무직원 임금 지급기준.hwp", kind: "hwp" },
-                { name: "경기도교육청 교육공무직원 취업규칙(2025.11.1.시행)", file: "w031.hwpx", download: "경기도교육청 교육공무직원 취업규칙(2025.11.1.시행).hwpx", kind: "hwp" },
-                { name: "경기도교육청 특수운영직군 취업규칙(2025.11.1.시행)", file: "w032.hwp", download: "경기도교육청 특수운영직군 취업규칙(2025.11.1.시행).hwp", kind: "hwp" },
+                { name: "2026년도 경기도교육청 교육공무직원 임금 지급기준", file: "w030.hwp?v=20261208-logo", download: "2026년도 경기도교육청 교육공무직원 임금 지급기준.hwp", kind: "hwp" },
+                { name: "경기도교육청 교육공무직원 취업규칙(2025.11.1.시행)", file: "w031.hwpx?v=20261208-logo", download: "경기도교육청 교육공무직원 취업규칙(2025.11.1.시행).hwpx", kind: "hwp" },
+                { name: "경기도교육청 특수운영직군 취업규칙(2025.11.1.시행)", file: "w032.hwp?v=20261208-logo", download: "경기도교육청 특수운영직군 취업규칙(2025.11.1.시행).hwp", kind: "hwp" },
                 { name: "근로기준법(법률)(제21373호)(20260820)", file: "w033.pdf", download: "근로기준법(법률)(제21373호)(20260820).pdf", kind: "pdf" },
-                { name: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획", file: "w034.hwp", download: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획.hwp", kind: "hwp" },
+                { name: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획", file: "w034.hwp?v=20261208-logo", download: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획.hwp", kind: "hwp" },
                 { name: "경기도안성교육지원청 교육과_통상임금 노사지도 지침에 따른 계약제교원 퇴직금 산정 방법 안내", file: "w035.pdf", download: "경기도안성교육지원청 교육과_통상임금 노사지도 지침에 따른 계약제교원 퇴직금 산정 방법 안내.pdf", kind: "pdf" },
               ],
             },
@@ -2448,16 +2448,16 @@ export const guides: Record<string, Guide> = {
                   type: "files",
                   dir: "salary-worker",
                   items: [
-                    { name: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획(2025.10.)", file: "w046.hwpx", download: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획(2025.10.).hwpx", kind: "hwp" },
-                    { name: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획(시행)", file: "w047.hwp", download: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획(시행).hwp", kind: "hwp" },
-                    { name: "2026년 경기도교육청 특수운영직군(시설미화원) 세부 운영계획", file: "w048.hwp", download: "2026년 경기도교육청 특수운영직군(시설미화원) 세부 운영계획.hwp", kind: "hwp" },
-                    { name: "2026년 경기도교육청 특수운영직군(시설미화원) 세부운영계획", file: "w049.hwp", download: "2026년 경기도교육청 특수운영직군(시설미화원) 세부운영계획.hwp", kind: "hwp" },
-                    { name: "2026년 교육공무직원 인사·복무 운영 관리 계획(2026.03.)", file: "w050.hwpx", download: "2026년 교육공무직원 인사ㆍ복무 운영 관리 계획(2026.03.).hwpx", kind: "hwp" },
+                    { name: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획(2025.10.)", file: "w046.hwpx?v=20261208-logo", download: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획(2025.10.).hwpx", kind: "hwp" },
+                    { name: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획(시행)", file: "w047.hwp?v=20261208-logo", download: "2026년 경기도교육청 시설당직원(특수운영직군) 운영 계획(시행).hwp", kind: "hwp" },
+                    { name: "2026년 경기도교육청 특수운영직군(시설미화원) 세부 운영계획", file: "w048.hwp?v=20261208-logo", download: "2026년 경기도교육청 특수운영직군(시설미화원) 세부 운영계획.hwp", kind: "hwp" },
+                    { name: "2026년 경기도교육청 특수운영직군(시설미화원) 세부운영계획", file: "w049.hwp?v=20261208-logo", download: "2026년 경기도교육청 특수운영직군(시설미화원) 세부운영계획.hwp", kind: "hwp" },
+                    { name: "2026년 교육공무직원 인사·복무 운영 관리 계획(2026.03.)", file: "w050.hwpx?v=20261208-logo", download: "2026년 교육공무직원 인사ㆍ복무 운영 관리 계획(2026.03.).hwpx", kind: "hwp" },
                     { name: "결격사유 부존재 본인 확인서", file: "w051.hwpx", download: "결격사유 부존재 본인 확인서.hwpx", kind: "hwp" },
                     { name: "겸업허가 신청서", file: "w052.hwpx", download: "겸업허가 신청서.hwpx", kind: "hwp" },
                     { name: "경기도교육감 소속 교육공무직원 복무제도 안내 주요 변경사항(2025.12.30.)", file: "w053.hwpx", download: "경기도교육감 소속 교육공무직원 복무제도 안내 주요 변경사항_서식 포함(2025.12.30.).hwpx", kind: "hwp" },
-                    { name: "경기도교육청 교육공무직원 공정채용 업무 지침(2026.3.1.)", file: "w054.hwp", download: "경기도교육청 교육공무직원 공정채용 업무 지침(2026.3.1.).hwp", kind: "hwp" },
-                    { name: "경기도교육청 교육공무직원 인력풀 운영계획(시행용) 2024.6.", file: "w055.hwpx", download: "경기도교육청 교육공무직원 인력풀 운영계획(시행용) 2024.6..hwpx", kind: "hwp" },
+                    { name: "경기도교육청 교육공무직원 공정채용 업무 지침(2026.3.1.)", file: "w054.hwp?v=20261208-logo", download: "경기도교육청 교육공무직원 공정채용 업무 지침(2026.3.1.).hwp", kind: "hwp" },
+                    { name: "경기도교육청 교육공무직원 인력풀 운영계획(시행용) 2024.6.", file: "w055.hwpx?v=20261208-logo", download: "경기도교육청 교육공무직원 인력풀 운영계획(시행용) 2024.6..hwpx", kind: "hwp" },
                     { name: "교육공무직원 휴가 및 휴직에 따른 대체인력 채용 관련사항", file: "w056.hwp", download: "교육공무직원 휴가 및 휴직에 따른 대체인력 채용 관련사항(2026년 교육공무직원 인사ㆍ복무 운영 관리 계획 발췌).hwp", kind: "hwp" },
                     { name: "교육공무직원 휴직 보고 및 대체직 채용 승인 요청", file: "w057.hwpx", download: "교육공무직원 휴직 보고 및 대체직 채용 승인 요청.hwpx", kind: "hwp" },
                     { name: "교육장 채용 권한 위임 직종(경기도교육청 교육공무직원 운영 규정)", file: "w058.hwp", download: "교육장 채용 권한 위임 직종(경기도교육청 교육공무직원 운영 규정).hwp", kind: "hwp" },
@@ -3024,7 +3024,7 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "2024년도 경기도교육청 정기 재물조사 지침[재무관리과 2025.1]",
-                    file: "p035.hwp",
+                    file: "p035.hwp?v=20261208-logo",
                     download: "16-06-03 2024년도 경기도교육청 정기 재물조사 지침[재무관리과 2025.1].hwp",
                     kind: "hwp",
                   },
@@ -3042,7 +3042,7 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "2024년도 전자태그(RFID) 기반 물품관리시스템 구축 사업 계획 [재무관리과 2023.12.]",
-                    file: "p050.hwpx",
+                    file: "p050.hwpx?v=20261208-logo",
                     download: "16-08-03 2024년도 전자태그(RFID) 기반 물품관리시스템 구축 사업 계획 [재무관리과 2023.12.].hwpx",
                     kind: "hwp",
                   },
@@ -3054,13 +3054,13 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "물품선정위원회 운영 기준 [재무관리과 2024.12.]",
-                    file: "p052.hwp",
+                    file: "p052.hwp?v=20261208-logo",
                     download: "물품선정위원회 운영 기준 [재무관리과 2024.12.].hwp",
                     kind: "hwp",
                   },
                   {
                     name: "참고_물품선정위원회 운영 기준",
-                    file: "p056.hwp",
+                    file: "p056.hwp?v=20261208-logo",
                     download: "참고_물품선정위원회 운영 기준.hwp",
                     kind: "hwp",
                   },
@@ -3083,7 +3083,7 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "2022.12.31. 채권 관리 업무 편람(개정판)",
-                    file: "p058.pdf",
+                    file: "p058.pdf?v=20261208-logo",
                     download: "★ 2022.12.31. 채권 관리 업무 편람(개정판).pdf",
                     kind: "pdf",
                   },
@@ -3101,7 +3101,7 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "경기도 31개 시군 건축조례(차양 및 비가람시설) 개정 결과 안내",
-                    file: "p071.pdf",
+                    file: "p071.pdf?v=20261208-logo",
                     download: "17-02-11 경기도 31개 시군 건축조례(차양 및 비가람시설) 개정 결과 안내.pdf",
                     kind: "pdf",
                   },
@@ -3137,7 +3137,7 @@ export const guides: Record<string, Guide> = {
                   },
                   {
                     name: "공유재산(매점 및 자동판매기) 우선 사용허가 유의사항 알림",
-                    file: "p088.pdf",
+                    file: "p088.pdf?v=20261208-logo",
                     download: "17-04-08 공유재산(매점 및 자동판매기) 우선 사용허가 유의사항 알림.pdf",
                     kind: "pdf",
                   },
@@ -3359,7 +3359,7 @@ export const guides: Record<string, Guide> = {
               items: [
                 {
                   name: "국민신문고 민원 처리 매뉴얼",
-                  file: "sinmungo-manual.hwpx",
+                  file: "sinmungo-manual.hwpx?v=20261208-logo",
                   download: "[신문고] 국민신문고 민원 처리 매뉴얼(25.6.).hwpx",
                   kind: "hwp",
                 },
@@ -3409,13 +3409,13 @@ export const guides: Record<string, Guide> = {
               items: [
                 {
                   name: "2026 보도자료 서식",
-                  file: "press-form-2026.hwp",
+                  file: "press-form-2026.hwp?v=20261208-logo",
                   download: "[보도자료] ＃2026 보도자료 서식.hwp",
                   kind: "hwp",
                 },
                 {
                   name: "보도자료 제출절차 및 유의사항",
-                  file: "press-guide.pdf",
+                  file: "press-guide.pdf?v=20261208-logo",
                   download: "[보도자료] 보도자료 제출절차 및 유의사항.pdf",
                   kind: "pdf",
                 },
@@ -3491,14 +3491,14 @@ export const guides: Record<string, Guide> = {
               items: [
                 {
                   name: "2026학년도 기간제교원 맞춤형복지제도 업무처리 기준",
-                  file: "w005.hwp",
+                  file: "w005.hwp?v=20261208-logo",
                   download:
                     "경기도교육복지종합센터 기획운영부_[붙임2] 2026학년도 기간제교원 맞춤형복지제도 업무처리 기준.hwp",
                   kind: "hwp",
                 },
                 {
                   name: "2026년 사립학교 교육공무직원 맞춤형복지 업무처리 기준",
-                  file: "w006.hwp",
+                  file: "w006.hwp?v=20261208-logo",
                   download:
                     "경기도교육청 사립학교과_(발송)2026년 사립학교 교육공무직원 맞춤형복지 업무처리 기준.hwp",
                   kind: "hwp",
@@ -3678,7 +3678,7 @@ export const guides: Record<string, Guide> = {
                 },
                 {
                   name: "2026 학교 업무매뉴얼 행정",
-                  file: "admin-manual-2026.pdf",
+                  file: "admin-manual-2026.pdf?v=20261208-logo",
                   download: "2026 학교 업무매뉴얼 행정 - 최종 - 수정.pdf",
                   kind: "pdf",
                 },
