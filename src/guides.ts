@@ -1,3 +1,4 @@
+import { revisedPrimerSections } from "./primerSections";
 // 성장입문서(PDF) 내용을 카테고리별로 깔끔하게 재구성한 가이드 콘텐츠.
 // 원문 이미지를 그대로 넣지 않고, 표·단계형 흐름도·용어·Q&A 등 블록으로 정리합니다.
 
@@ -261,6 +262,7 @@ export const guides: Record<string, Guide> = {
         label: "매뉴얼",
         docKey: "expense",
         sections: [
+          ...revisedPrimerSections.expense,
       {
         title: "신규자 필수자료",
         blocks: [
@@ -695,6 +697,7 @@ export const guides: Record<string, Guide> = {
         label: "매뉴얼",
         docKey: "contract",
         sections: [
+          ...revisedPrimerSections.contract,
         {
           title: "계약 업무매뉴얼(제13편)",
           blocks: [
@@ -1494,6 +1497,7 @@ export const guides: Record<string, Guide> = {
         },
       ],
       manual: [
+        ...revisedPrimerSections["salary-official"],
         {
           title: "법령·규정·업무지침",
           blocks: [
@@ -2028,6 +2032,7 @@ export const guides: Record<string, Guide> = {
         },
       ],
       manual: [
+        ...revisedPrimerSections["salary-worker"],
         {
           title: "급여 업무 매뉴얼·지침",
           blocks: [
@@ -2955,6 +2960,7 @@ export const guides: Record<string, Guide> = {
         },
       ],
       manual: [
+        ...revisedPrimerSections["property"],
         {
           title: "물품관리 매뉴얼·지침",
           blocks: [
@@ -3195,9 +3201,9 @@ export const guides: Record<string, Guide> = {
               dir: "gongtong",
               items: [
                 {
-                  name: "성장입문서 발췌 — Ⅲ. 복무·출장·초과근무",
-                  file: "primer-service.pdf",
-                  download: "신규공무원 성장입문서(행정공통) - 복무.pdf",
+                  name: "성장입문서 발췌 — Ⅲ. 복무·출장·초과근무 (2026.10. 개정)",
+                  file: "primer-service.pdf?v=20261208",
+                  download: "신규공무원 성장입문서(행정공통) - 복무(개정).pdf",
                   kind: "pdf",
                 },
               ],
@@ -3238,9 +3244,9 @@ export const guides: Record<string, Guide> = {
               dir: "gongtong",
               items: [
                 {
-                  name: "성장입문서 발췌 — Ⅳ. 발령·전보·승진",
-                  file: "primer-personnel.pdf",
-                  download: "신규공무원 성장입문서(행정공통) - 인사(발령·전보·승진).pdf",
+                  name: "성장입문서 발췌 — Ⅳ. 발령·전보·승진 (2026.10. 개정)",
+                  file: "primer-personnel.pdf?v=20261208",
+                  download: "신규공무원 성장입문서(행정공통) - 인사(발령·전보·승진)(개정).pdf",
                   kind: "pdf",
                 },
               ],
@@ -3264,9 +3270,9 @@ export const guides: Record<string, Guide> = {
               dir: "gongtong",
               items: [
                 {
-                  name: "성장입문서 발췌 — Ⅳ. 교육훈련",
-                  file: "primer-training.pdf",
-                  download: "신규공무원 성장입문서(행정공통) - 교육훈련.pdf",
+                  name: "성장입문서 발췌 — Ⅳ. 교육훈련 (2026.10. 개정)",
+                  file: "primer-training.pdf?v=20261208",
+                  download: "신규공무원 성장입문서(행정공통) - 교육훈련(개정).pdf",
                   kind: "pdf",
                 },
               ],
@@ -3291,9 +3297,9 @@ export const guides: Record<string, Guide> = {
               dir: "gongtong",
               items: [
                 {
-                  name: "성장입문서 발췌 — Ⅴ. 보안",
-                  file: "primer-security.pdf",
-                  download: "신규공무원 성장입문서(행정공통) - 보안.pdf",
+                  name: "성장입문서 발췌 — Ⅴ. 보안 (2026.10. 개정)",
+                  file: "primer-security.pdf?v=20261208",
+                  download: "신규공무원 성장입문서(행정공통) - 보안(개정).pdf",
                   kind: "pdf",
                 },
               ],
@@ -3335,9 +3341,9 @@ export const guides: Record<string, Guide> = {
               dir: "gongtong",
               items: [
                 {
-                  name: "성장입문서 발췌 — Ⅴ. 전화민원 응대",
-                  file: "primer-civil.pdf",
-                  download: "신규공무원 성장입문서(행정공통) - 전화민원 응대.pdf",
+                  name: "성장입문서 발췌 — Ⅴ. 전화민원 응대 (2026.10. 개정)",
+                  file: "primer-civil.pdf?v=20261208",
+                  download: "신규공무원 성장입문서(행정공통) - 전화민원 응대(개정).pdf",
                   kind: "pdf",
                 },
               ],
@@ -3454,9 +3460,9 @@ export const guides: Record<string, Guide> = {
               dir: "gongtong",
               items: [
                 {
-                  name: "성장입문서 발췌 — Ⅱ. 나를 위한 보상, 공무원 복지",
-                  file: "primer-welfare.pdf",
-                  download: "신규공무원 성장입문서(행정공통) - 공무원 복지.pdf",
+                  name: "성장입문서 발췌 — Ⅱ. 나를 위한 보상, 공무원 복지 (2026.10. 개정)",
+                  file: "primer-welfare.pdf?v=20261208",
+                  download: "신규공무원 성장입문서(행정공통) - 공무원 복지(개정).pdf",
                   kind: "pdf",
                 },
               ],
@@ -3578,9 +3584,9 @@ export const guides: Record<string, Guide> = {
               dir: "gongtong",
               items: [
                 {
-                  name: "성장입문서 발췌 — Ⅴ. 예산",
-                  file: "primer-budget.pdf",
-                  download: "신규공무원 성장입문서(행정공통) - 예산.pdf",
+                  name: "성장입문서 발췌 — Ⅴ. 예산 (2026.10. 개정)",
+                  file: "primer-budget.pdf?v=20261208",
+                  download: "신규공무원 성장입문서(행정공통) - 예산(개정).pdf",
                   kind: "pdf",
                 },
               ],
@@ -3610,9 +3616,9 @@ export const guides: Record<string, Guide> = {
               dir: "gongtong",
               items: [
                 {
-                  name: "성장입문서 발췌 — Ⅴ. 공문서 작성",
-                  file: "primer-docs.pdf",
-                  download: "신규공무원 성장입문서(행정공통) - 공문서.pdf",
+                  name: "성장입문서 발췌 — Ⅴ. 공문서 작성 (2026.10. 개정)",
+                  file: "primer-docs.pdf?v=20261208",
+                  download: "신규공무원 성장입문서(행정공통) - 공문서(개정).pdf",
                   kind: "pdf",
                 },
               ],
@@ -3665,9 +3671,9 @@ export const guides: Record<string, Guide> = {
               dir: "gongtong",
               items: [
                 {
-                  name: "신규공무원을 위한 성장입문서(행정공통)",
-                  file: "primer-2026.pdf",
-                  download: "1. 신규공무원을 위한 성장입문서(행정공통).pdf",
+                  name: "신규공무원을 위한 성장입문서(행정공통) (2026.10. 개정)",
+                  file: "primer-2026.pdf?v=20261208",
+                  download: "1. 신규공무원을 위한 성장입문서(행정공통)(개정).pdf",
                   kind: "pdf",
                 },
                 {

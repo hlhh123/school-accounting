@@ -1,0 +1,601 @@
+{
+  "revision": "2026-10",
+  "updated": "2026-12-08",
+  "logo_policy": "개정 PDF 원본 로고 그대로 보존",
+  "files": [
+    {
+      "key": "2026",
+      "book": "1",
+      "dir": "gongtong",
+      "file": "primer-2026.pdf",
+      "title": "행정공통 전체본",
+      "start": 1,
+      "end": 77,
+      "printed": "전체 77쪽",
+      "guides": [
+        "admin-general"
+      ],
+      "old": true,
+      "full": true,
+      "source": "1. 신규공무원을 위한 성장입문서(행정공통)(개정).pdf",
+      "page_count": 77,
+      "sha256": "4aca35cede921aad15442fb7fb2e0f64813c221c36e5cc5e8ec45e853710677a",
+      "size": 21435831
+    },
+    {
+      "key": "welfare",
+      "book": "1",
+      "dir": "gongtong",
+      "file": "primer-welfare.pdf",
+      "title": "공무원복지",
+      "start": 16,
+      "end": 25,
+      "printed": "본문 8~17쪽",
+      "guides": [
+        "welfare"
+      ],
+      "old": true,
+      "full": false,
+      "source": "1. 신규공무원을 위한 성장입문서(행정공통)(개정).pdf",
+      "page_count": 10,
+      "sha256": "12780977c21dac1cb48336eaf6a98ef1dcecc352558c21e76900e11f1c220e78",
+      "size": 5707747
+    },
+    {
+      "key": "service",
+      "book": "1",
+      "dir": "gongtong",
+      "file": "primer-service.pdf",
+      "title": "복무·출장·초과근무",
+      "start": 26,
+      "end": 39,
+      "printed": "본문 18~31쪽",
+      "guides": [
+        "service"
+      ],
+      "old": true,
+      "full": false,
+      "source": "1. 신규공무원을 위한 성장입문서(행정공통)(개정).pdf",
+      "page_count": 14,
+      "sha256": "68087922f15ae9c6cb67c0ff9ac1db5f8e696405e14cfb07a0d3b6a7b37e0245",
+      "size": 7801074
+    },
+    {
+      "key": "training",
+      "book": "1",
+      "dir": "gongtong",
+      "file": "primer-training.pdf",
+      "title": "교육훈련",
+      "start": 42,
+      "end": 46,
+      "printed": "본문 34~38쪽",
+      "guides": [
+        "training"
+      ],
+      "old": true,
+      "full": false,
+      "source": "1. 신규공무원을 위한 성장입문서(행정공통)(개정).pdf",
+      "page_count": 5,
+      "sha256": "d84de8d8e045352e15e98126e88f7ceed9017a9547125858312fa06b5aec5fe2",
+      "size": 1034758
+    },
+    {
+      "key": "personnel",
+      "book": "1",
+      "dir": "gongtong",
+      "file": "primer-personnel.pdf",
+      "title": "발령·전보·승진",
+      "start": 47,
+      "end": 49,
+      "printed": "본문 39~41쪽",
+      "guides": [
+        "personnel"
+      ],
+      "old": true,
+      "full": false,
+      "source": "1. 신규공무원을 위한 성장입문서(행정공통)(개정).pdf",
+      "page_count": 3,
+      "sha256": "20b13108f3ca88cf275f7df52e3bc1cc3f7239427dcca542bbca1d781bc8d8f8",
+      "size": 442689
+    },
+    {
+      "key": "docs",
+      "book": "1",
+      "dir": "gongtong",
+      "file": "primer-docs.pdf",
+      "title": "공문서 작성",
+      "start": 59,
+      "end": 64,
+      "printed": "본문 51~56쪽",
+      "guides": [
+        "official-docs"
+      ],
+      "old": true,
+      "full": false,
+      "source": "1. 신규공무원을 위한 성장입문서(행정공통)(개정).pdf",
+      "page_count": 6,
+      "sha256": "c2ceaba0f85f4da1ac5923488b1307a1885249819650fe6a8929984869511917",
+      "size": 1333322
+    },
+    {
+      "key": "budget",
+      "book": "1",
+      "dir": "gongtong",
+      "file": "primer-budget.pdf",
+      "title": "예산",
+      "start": 65,
+      "end": 69,
+      "printed": "본문 57~61쪽",
+      "guides": [
+        "budget-terms"
+      ],
+      "old": true,
+      "full": false,
+      "source": "1. 신규공무원을 위한 성장입문서(행정공통)(개정).pdf",
+      "page_count": 5,
+      "sha256": "2752d5e23d246ab61703ed8d250c89962561e358171d45aad1aed6fd261340a1",
+      "size": 2350519
+    },
+    {
+      "key": "security",
+      "book": "1",
+      "dir": "gongtong",
+      "file": "primer-security.pdf",
+      "title": "보안",
+      "start": 70,
+      "end": 70,
+      "printed": "본문 62쪽",
+      "guides": [
+        "security"
+      ],
+      "old": true,
+      "full": false,
+      "source": "1. 신규공무원을 위한 성장입문서(행정공통)(개정).pdf",
+      "page_count": 1,
+      "sha256": "f9b697ed335ea46649d90467a4f89754cf413d1174373250d555658498da6cd7",
+      "size": 839791
+    },
+    {
+      "key": "civil",
+      "book": "1",
+      "dir": "gongtong",
+      "file": "primer-civil.pdf",
+      "title": "전화민원 응대",
+      "start": 71,
+      "end": 71,
+      "printed": "본문 63쪽",
+      "guides": [
+        "civil-affairs"
+      ],
+      "old": true,
+      "full": false,
+      "source": "1. 신규공무원을 위한 성장입문서(행정공통)(개정).pdf",
+      "page_count": 1,
+      "sha256": "826c41ea5818f2deaab0d81663ea5ac46c91ab606f2bdd714c5d0c40596db15e",
+      "size": 860281
+    },
+    {
+      "key": "expense-contract",
+      "book": "2",
+      "dir": "primers",
+      "file": "expense-contract-2026-10.pdf",
+      "title": "지출·계약 전체본",
+      "start": 1,
+      "end": 72,
+      "printed": "전체 72쪽",
+      "guides": [
+        "expense",
+        "contract"
+      ],
+      "old": false,
+      "full": true,
+      "source": "2. 신규공무원을 위한 성장입문서(지출·계약)(개정).pdf",
+      "page_count": 72,
+      "sha256": "5c578248c8ba2764c26fcc7572c147b31c43a48a3ad468bc42b228bd09983c85",
+      "size": 11874689
+    },
+    {
+      "key": "expense",
+      "book": "2",
+      "dir": "primers",
+      "file": "expense-2026-10.pdf",
+      "title": "지출 업무 첫걸음",
+      "start": 4,
+      "end": 31,
+      "printed": "본문 1~27쪽 및 앞쪽 문답목차",
+      "guides": [
+        "expense"
+      ],
+      "old": false,
+      "full": false,
+      "source": "2. 신규공무원을 위한 성장입문서(지출·계약)(개정).pdf",
+      "page_count": 28,
+      "sha256": "bd7b7f7e3519a87567a6a7e43ba00e37ef7ac80794eff3df1af34666860855de",
+      "size": 5181473
+    },
+    {
+      "key": "contract-basics",
+      "book": "2",
+      "dir": "primers",
+      "file": "contract-basics-2026-10.pdf",
+      "title": "계약 개념·흐름도·금액별 계약방법",
+      "start": 34,
+      "end": 39,
+      "printed": "본문 30~35쪽",
+      "guides": [
+        "contract"
+      ],
+      "old": false,
+      "full": false,
+      "source": "2. 신규공무원을 위한 성장입문서(지출·계약)(개정).pdf",
+      "page_count": 6,
+      "sha256": "8c136506839d2a997bfda2a3c5509205dd1c63c3acadbf6c14fa25fcd3b5e5ed",
+      "size": 1110590
+    },
+    {
+      "key": "contract-goods",
+      "book": "2",
+      "dir": "primers",
+      "file": "contract-goods-2026-10.pdf",
+      "title": "물품·도서 계약",
+      "start": 40,
+      "end": 46,
+      "printed": "본문 36~42쪽",
+      "guides": [
+        "contract"
+      ],
+      "old": false,
+      "full": false,
+      "source": "2. 신규공무원을 위한 성장입문서(지출·계약)(개정).pdf",
+      "page_count": 7,
+      "sha256": "79ee520bad91ac8b8a441fd2fe93f177b875d379870aa54fa28b01753300a125",
+      "size": 1565330
+    },
+    {
+      "key": "contract-meals",
+      "book": "2",
+      "dir": "primers",
+      "file": "contract-meals-2026-10.pdf",
+      "title": "급식 계약",
+      "start": 47,
+      "end": 50,
+      "printed": "본문 43~46쪽",
+      "guides": [
+        "contract"
+      ],
+      "old": false,
+      "full": false,
+      "source": "2. 신규공무원을 위한 성장입문서(지출·계약)(개정).pdf",
+      "page_count": 4,
+      "sha256": "571dcc2f07526660c98e4a3c96c1c0dadc69a56c6726b3647b9dd4cd27eac99d",
+      "size": 1506644
+    },
+    {
+      "key": "contract-service",
+      "book": "2",
+      "dir": "primers",
+      "file": "contract-service-2026-10.pdf",
+      "title": "용역·전세버스 계약",
+      "start": 51,
+      "end": 53,
+      "printed": "본문 47~49쪽",
+      "guides": [
+        "contract"
+      ],
+      "old": false,
+      "full": false,
+      "source": "2. 신규공무원을 위한 성장입문서(지출·계약)(개정).pdf",
+      "page_count": 3,
+      "sha256": "fe0dbc79ef99a6f31c4447273a67cfe84094d86258fc16fdfcd5697ca99c1548",
+      "size": 579063
+    },
+    {
+      "key": "contract-construction",
+      "book": "2",
+      "dir": "primers",
+      "file": "contract-construction-2026-10.pdf",
+      "title": "공사 계약",
+      "start": 54,
+      "end": 59,
+      "printed": "본문 50~55쪽",
+      "guides": [
+        "contract"
+      ],
+      "old": false,
+      "full": false,
+      "source": "2. 신규공무원을 위한 성장입문서(지출·계약)(개정).pdf",
+      "page_count": 6,
+      "sha256": "96b79a5b8898082d5b4a080e6198b0da6b9b3a961f35dd3d2a40f4c95ad26733",
+      "size": 951996
+    },
+    {
+      "key": "expense-contract-faq",
+      "book": "2",
+      "dir": "primers",
+      "file": "expense-contract-faq-2026-10.pdf",
+      "title": "지출·계약 자주 묻는 질문",
+      "start": 61,
+      "end": 68,
+      "printed": "본문 57~64쪽",
+      "guides": [
+        "expense",
+        "contract"
+      ],
+      "old": false,
+      "full": false,
+      "source": "2. 신규공무원을 위한 성장입문서(지출·계약)(개정).pdf",
+      "page_count": 8,
+      "sha256": "71db9205b397fa47861742c943118683b4cd39f2360e955ac03e99b085ac9d51",
+      "size": 1370111
+    },
+    {
+      "key": "property",
+      "book": "3",
+      "dir": "primers",
+      "file": "property-2026-10.pdf",
+      "title": "물품 전체본",
+      "start": 1,
+      "end": 63,
+      "printed": "전체 63쪽",
+      "guides": [
+        "property"
+      ],
+      "old": false,
+      "full": true,
+      "source": "3. 신규공무원을 위한 성장입문서(물품)(개정).pdf",
+      "page_count": 63,
+      "sha256": "93c426ceb7e31182fbe33744ae454cc260e9d5496f629df34a4079404777f720",
+      "size": 23795188
+    },
+    {
+      "key": "property-acquire",
+      "book": "3",
+      "dir": "primers",
+      "file": "property-acquire-2026-10.pdf",
+      "title": "물품 취득·예산·검수·등록",
+      "start": 6,
+      "end": 19,
+      "printed": "본문 1~13쪽 및 앞쪽 문답목차",
+      "guides": [
+        "property"
+      ],
+      "old": false,
+      "full": false,
+      "source": "3. 신규공무원을 위한 성장입문서(물품)(개정).pdf",
+      "page_count": 14,
+      "sha256": "defbfb37afb7fdd5efe278ead36d7a30df755411a4ada2f9964277ddbd7777f2",
+      "size": 6447372
+    },
+    {
+      "key": "property-manage",
+      "book": "3",
+      "dir": "primers",
+      "file": "property-manage-2026-10.pdf",
+      "title": "물품 사용·보관·재물조사·RFID",
+      "start": 20,
+      "end": 35,
+      "printed": "본문 14~29쪽",
+      "guides": [
+        "property"
+      ],
+      "old": false,
+      "full": false,
+      "source": "3. 신규공무원을 위한 성장입문서(물품)(개정).pdf",
+      "page_count": 16,
+      "sha256": "c03c4b77ef11d1c8e026d7c76f716a15449f2927b8708fcfd361e0e0de66c30d",
+      "size": 12668321
+    },
+    {
+      "key": "property-dispose",
+      "book": "3",
+      "dir": "primers",
+      "file": "property-dispose-2026-10.pdf",
+      "title": "물품 불용·관리전환·매각·폐기",
+      "start": 36,
+      "end": 55,
+      "printed": "본문 30~49쪽",
+      "guides": [
+        "property"
+      ],
+      "old": false,
+      "full": false,
+      "source": "3. 신규공무원을 위한 성장입문서(물품)(개정).pdf",
+      "page_count": 20,
+      "sha256": "5aa94988bbfeacb4c386e79f60192fd3df13a769c4f98150cfaa90c8659e6676",
+      "size": 8102783
+    },
+    {
+      "key": "property-faq",
+      "book": "3",
+      "dir": "primers",
+      "file": "property-faq-2026-10.pdf",
+      "title": "물품 자주 묻는 질문",
+      "start": 56,
+      "end": 59,
+      "printed": "본문 50~53쪽",
+      "guides": [
+        "property"
+      ],
+      "old": false,
+      "full": false,
+      "source": "3. 신규공무원을 위한 성장입문서(물품)(개정).pdf",
+      "page_count": 4,
+      "sha256": "2ed4da4b204b24ce65ee4298f7a32fc1999943ff09d148044d794ff2b3a57912",
+      "size": 355285
+    },
+    {
+      "key": "salary",
+      "book": "4",
+      "dir": "primers",
+      "file": "salary-2026-10.pdf",
+      "title": "급여 전체본",
+      "start": 1,
+      "end": 69,
+      "printed": "전체 69쪽",
+      "guides": [
+        "salary-official",
+        "salary-worker"
+      ],
+      "old": false,
+      "full": true,
+      "source": "4. 신규공무원을 위한 성장입문서(급여)(개정).pdf",
+      "page_count": 69,
+      "sha256": "09f03dc1f63b2a6a521de4231547c1f3de48a2073ad05af9feab49e6781c5dca",
+      "size": 10343271
+    },
+    {
+      "key": "salary-basics",
+      "book": "4",
+      "dir": "primers",
+      "file": "salary-basics-2026-10.pdf",
+      "title": "급여 흐름도·세금·4대보험",
+      "start": 6,
+      "end": 16,
+      "printed": "본문 2~12쪽",
+      "guides": [
+        "salary-official",
+        "salary-worker"
+      ],
+      "old": false,
+      "full": false,
+      "source": "4. 신규공무원을 위한 성장입문서(급여)(개정).pdf",
+      "page_count": 11,
+      "sha256": "ecbd33f31b8b3b54087d490145a23f09331f0a8352b14e445fb881e93db36cc3",
+      "size": 1361482
+    },
+    {
+      "key": "salary-local",
+      "book": "4",
+      "dir": "primers",
+      "file": "salary-local-2026-10.pdf",
+      "title": "지방공무원 급여·수당",
+      "start": 17,
+      "end": 26,
+      "printed": "본문 13~22쪽",
+      "guides": [
+        "salary-official"
+      ],
+      "old": false,
+      "full": false,
+      "source": "4. 신규공무원을 위한 성장입문서(급여)(개정).pdf",
+      "page_count": 10,
+      "sha256": "a16f267a5a4719dd52b40af09b79c6d35fd650cb9a1c3ef0069eaee8a887f1a1",
+      "size": 1466108
+    },
+    {
+      "key": "salary-teacher",
+      "book": "4",
+      "dir": "primers",
+      "file": "salary-teacher-2026-10.pdf",
+      "title": "교육공무원 급여·수당",
+      "start": 27,
+      "end": 38,
+      "printed": "본문 23~34쪽",
+      "guides": [
+        "salary-official"
+      ],
+      "old": false,
+      "full": false,
+      "source": "4. 신규공무원을 위한 성장입문서(급여)(개정).pdf",
+      "page_count": 12,
+      "sha256": "231cff26b444dcff9b539d54b6803435543b1ba773c7e2c5aeb992300dcee3f2",
+      "size": 2175476
+    },
+    {
+      "key": "salary-common",
+      "book": "4",
+      "dir": "primers",
+      "file": "salary-common-2026-10.pdf",
+      "title": "지방공무원·교육공무원 공통 적용 항목",
+      "start": 47,
+      "end": 49,
+      "printed": "본문 43~45쪽",
+      "guides": [
+        "salary-official"
+      ],
+      "old": false,
+      "full": false,
+      "source": "4. 신규공무원을 위한 성장입문서(급여)(개정).pdf",
+      "page_count": 3,
+      "sha256": "999156bf65c9ce1f41e8fe162056246b413eb3467d5473dabee04d544c6c2bff",
+      "size": 1207643
+    },
+    {
+      "key": "salary-official-service",
+      "book": "4",
+      "dir": "primers",
+      "file": "salary-official-service-2026-10.pdf",
+      "title": "공무원 급여 관련 인사·복무",
+      "start": 52,
+      "end": 57,
+      "printed": "본문 48~53쪽",
+      "guides": [
+        "salary-official"
+      ],
+      "old": false,
+      "full": false,
+      "source": "4. 신규공무원을 위한 성장입문서(급여)(개정).pdf",
+      "page_count": 6,
+      "sha256": "dd88285d0cbfe0fdfbaa947d518c5c0c2c510124c460f8e8b61cebc1d7edfd11",
+      "size": 484173
+    },
+    {
+      "key": "salary-worker",
+      "book": "4",
+      "dir": "primers",
+      "file": "salary-worker-2026-10.pdf",
+      "title": "교육공무직원 급여·수당",
+      "start": 39,
+      "end": 44,
+      "printed": "본문 35~40쪽",
+      "guides": [
+        "salary-worker"
+      ],
+      "old": false,
+      "full": false,
+      "source": "4. 신규공무원을 위한 성장입문서(급여)(개정).pdf",
+      "page_count": 6,
+      "sha256": "bc25e7a9c023e60951c30de75519a4f80121707b304e21d79459e9ad6998b892",
+      "size": 773412
+    },
+    {
+      "key": "salary-worker-service",
+      "book": "4",
+      "dir": "primers",
+      "file": "salary-worker-service-2026-10.pdf",
+      "title": "교육공무직원 급여 관련 인사·복무",
+      "start": 58,
+      "end": 63,
+      "printed": "본문 54~59쪽",
+      "guides": [
+        "salary-worker"
+      ],
+      "old": false,
+      "full": false,
+      "source": "4. 신규공무원을 위한 성장입문서(급여)(개정).pdf",
+      "page_count": 6,
+      "sha256": "1bc3a1c33b9498872bab32a9a7286c6d05f59f4a7264a8b26ee2f0b1eb959207",
+      "size": 483322
+    },
+    {
+      "key": "salary-year",
+      "book": "4",
+      "dir": "primers",
+      "file": "salary-year-2026-10.pdf",
+      "title": "급여 연간 업무 주요 사항",
+      "start": 64,
+      "end": 65,
+      "printed": "본문 60~61쪽",
+      "guides": [
+        "salary-official",
+        "salary-worker"
+      ],
+      "old": false,
+      "full": false,
+      "source": "4. 신규공무원을 위한 성장입문서(급여)(개정).pdf",
+      "page_count": 2,
+      "sha256": "29f0dbc639ee4733339f4f3892118e8e2e8032eebf9a3282bd1208ff503e599b",
+      "size": 1260472
+    }
+  ]
+}
